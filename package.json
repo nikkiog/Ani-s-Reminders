@@ -1,0 +1,18 @@
+{
+  "name": "notion-task-reminders",
+  "version": "1.0.0",
+  "description": "Daily Notion task reminders via Slack DM",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/send-reminders.js",
+    "test": "node src/send-reminders.js"
+  },
+  "keywords": ["notion", "slack", "reminders", "automation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "@slack/web-api": "^7.0.4",
+    "dotenv": "^16.4.5"
+  }
+}
